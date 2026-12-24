@@ -1,0 +1,6 @@
+mcp>=2,<3
+langgraph
+langgraph-checkpoint-sqlite
+openai
+python-dotenv
+pytest
